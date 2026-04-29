@@ -1,0 +1,4 @@
+# Created at 2026-04-25T13:51:48.282
+
+com.qa.usermanagement.test.RegisterationTest.createuser() depends on nonexistent method registationPgSmokeTest
+
